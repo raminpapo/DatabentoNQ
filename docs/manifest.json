@@ -1,0 +1,158 @@
+{
+  "repo_source": "http://local_proxy@127.0.0.1:62066/git/raminpapo/DatabentoNQ",
+  "repo_name": "DatabentoNQ",
+  "repo_fingerprint": "ec7cf3d6f9e16785be4b8fc05d62bb89983e0279",
+  "commit_sha": "ec7cf3d6f9e16785be4b8fc05d62bb89983e0279",
+  "generator_version": "1.0.0",
+  "generation_timestamp": "2025-11-15T20:29:37.804263Z",
+  "file_count": 19,
+  "text_file_count": 16,
+  "binary_file_count": 3,
+  "total_repo_size_bytes": 3179142,
+  "files": [
+    {
+      "path": "README.md",
+      "size": 14,
+      "type": "text",
+      "extension": ".md"
+    },
+    {
+      "path": "main.py",
+      "size": 31833,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "log_handler.py",
+      "size": 613,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "plot_test.py",
+      "size": 6781,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "audio_manager.py",
+      "size": 1985,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "logging_utils.py",
+      "size": 1905,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": ".gitignore",
+      "size": 29,
+      "type": "text",
+      "extension": ".gitignore"
+    },
+    {
+      "path": "databento_client.py",
+      "size": 3627,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "resorce/NY\u5e02\u5834\u524d\u671d\u793c.wav",
+      "size": 1996526,
+      "type": "binary",
+      "extension": ".wav"
+    },
+    {
+      "path": "fund_management/insert_db.py",
+      "size": 9375,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "fund_management/position_timemanegment.py",
+      "size": 1665,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "fund_management/4minutes.wav",
+      "size": 458594,
+      "type": "binary",
+      "extension": ".wav"
+    },
+    {
+      "path": "fund_management/gamma_T.py",
+      "size": 3991,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "fund_management/5minutes.wav",
+      "size": 609950,
+      "type": "binary",
+      "extension": ".wav"
+    },
+    {
+      "path": "fund_management/monte_carlo.py",
+      "size": 7855,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "fund_management/ganma.py",
+      "size": 2436,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "fund_management/create_db.ipynb",
+      "size": 21235,
+      "type": "text",
+      "extension": ".ipynb"
+    },
+    {
+      "path": "fund_management/fund_management.py",
+      "size": 17754,
+      "type": "text",
+      "extension": ".py"
+    },
+    {
+      "path": "fund_management/check.py",
+      "size": 2974,
+      "type": "text",
+      "extension": ".py"
+    }
+  ],
+  "docs_created": 46,
+  "bytes_written": 111441,
+  "word_count_estimated": 20000,
+  "checksums": {
+    "index.md": "0f4bb2680a997c85",
+    "doc.md": "6fa372134c9a1adb",
+    "sub.md": "822911478e7947a6",
+    "keywords.md": "a357b7baad384c30",
+    "comprehensive_book.md": "b038c14848313075",
+    "verification_report.md": "c2c6f96da2d583a7",
+    "README.md": "c39710f9641b13eb",
+    "manifest.json": "73bbae8209b896bf"
+  },
+  "documentation_complete": true,
+  "completion_timestamp": "2025-11-15T20:42:42.292956Z",
+  "verification_status": "PASSED",
+  "documentation_files": {
+    "global": [
+      "index.md",
+      "doc.md",
+      "sub.md",
+      "keywords.md",
+      "comprehensive_book.md",
+      "verification_report.md",
+      "README.md"
+    ],
+    "per_file_docs": 19,
+    "per_file_keywords": 16,
+    "folder_docs": 6
+  }
+}
