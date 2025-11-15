@@ -1,0 +1,17 @@
+{
+  "repo_source": "http://local_proxy@127.0.0.1:53704/git/raminpapo/DatabentoNQ",
+  "repo_fingerprint": "ec7cf3d6f9e16785be4b8fc05d62bb89983e0279",
+  "commit_sha": "ec7cf3d6f9e16785be4b8fc05d62bb89983e0279",
+  "branch": "claude/repo-book-generator-01M4PGMHM5381zWAiRQPJijV",
+  "files_scanned": 18,
+  "text_files": 15,
+  "binary_files": 3,
+  "docs_created": 42,
+  "markdown_files": 46,
+  "words_estimated": 13975,
+  "bytes_written": 140878,
+  "timestamp_start": "2025-11-15T20:30:31.904266",
+  "timestamp_end": "2025-11-15T20:30:31.948443",
+  "generator_version": "1.0.0",
+  "errors": []
+}
