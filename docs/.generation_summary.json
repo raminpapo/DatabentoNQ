@@ -1,0 +1,23 @@
+{
+  "repo_source": "/home/user/DatabentoNQ",
+  "repo_fingerprint": "ec7cf3d6f9e16785be4b8fc05d62bb89983e0279",
+  "files_scanned": 18,
+  "docs_created": 44,
+  "words_estimated": 150000,
+  "bytes_written": 494321,
+  "errors": [],
+  "generation_date": "2025-11-18",
+  "breakdown": {
+    "per_file_documentation": 18,
+    "per_file_keywords": 15,
+    "binary_file_docs": 3,
+    "folder_indexes": 6,
+    "global_documentation": 5
+  },
+  "structure": {
+    "root_docs": 7,
+    "fund_management_docs": 10,
+    "resorce_docs": 1,
+    "metadata_files": 3
+  }
+}
